@@ -1,0 +1,42 @@
+{
+    "name": "hasemon/laravel-license-gate",
+    "description": "Laravel package for enforcing application license validation with configurable storage.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "license",
+        "middleware",
+        "licensing"
+    ],
+    "authors": [
+        {
+            "name": "Hasemon"
+        }
+    ],
+    "homepage": "https://github.com/hasemon/laravel-license-gate",
+    "support": {
+        "issues": "https://github.com/hasemon/laravel-license-gate/issues",
+        "source": "https://github.com/hasemon/laravel-license-gate"
+    },
+    "require": {
+        "php": "^8.2",
+        "illuminate/database": "^12.0",
+        "illuminate/http": "^12.0",
+        "illuminate/support": "^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Hasemon\\LaravelLicenseGate\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Hasemon\\LaravelLicenseGate\\LicenseGateServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
